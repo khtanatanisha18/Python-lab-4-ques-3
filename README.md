@@ -1,1 +1,6 @@
-# Python-lab-4-ques-3
+About This Project
+This project is built using Python and the Pandas library. It is designed to filter students who are eligible based on their marks and attendance.Problem Statement
+A student is eligible only if they have marks 60 or more and attendance 75% or more. This program automates the process of finding eligible students from a large list.How It Works
+First, the program takes the total number of students. Then it collects each student's name, marks, and attendance. All this data is stored in a Pandas DataFrame. After that, it filters out only the eligible students and sorts them by marks in descending order. If two students have the same marks, they are sorted alphabetically by name. In the end, it shows the eligible list and the total count.Key FeaturesUses Pandas DataFrame for efficient data handlingFilters data using multiple conditionsSorts by marks and nameDisplays total number of eligible studentsHandles the case when no student is eligibleWhat I Learned
+From this lab, I learned how to use Pandas for real-world data filtering and sorting. I understood how DataFrames make it easier to work with tabular data compared to normal Python lists.Technologies Used
+Python, Pandas Library
